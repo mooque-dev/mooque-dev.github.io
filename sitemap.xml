@@ -36,11 +36,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://mooque-dev.github.io/now</loc>
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://mooque-dev.github.io/work/2024-wrapped</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
