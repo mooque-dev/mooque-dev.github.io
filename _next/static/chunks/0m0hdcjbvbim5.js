@@ -1,6 +1,6 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,53348,e=>{"use strict";var r=e.i(43476),t=e.i(71645);e.s(["default",0,function({error:e,reset:n}){return(0,t.useEffect)(()=>{console.error("[global error]",e)},[e]),(0,r.jsx)("html",{lang:"en",children:(0,r.jsxs)("body",{style:{margin:0,minHeight:"100vh",display:"flex",alignItems:"center",justifyContent:"center",padding:"2rem",textAlign:"center",background:"#f7f4ec",color:"#141210",fontFamily:"ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"},children:[(0,r.jsx)("style",{children:`
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,53348,e=>{"use strict";var r=e.i(43476),t=e.i(71645);e.s(["default",0,function({error:e,reset:n}){return(0,t.useEffect)(()=>{console.error("[global error]",e)},[e]),(0,r.jsx)("html",{lang:"en",children:(0,r.jsxs)("body",{style:{margin:0,minHeight:"100vh",display:"flex",alignItems:"center",justifyContent:"center",padding:"2rem",textAlign:"center",background:"#ffffff",color:"#0a0a0a",fontFamily:"ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"},children:[(0,r.jsx)("style",{children:`
           @media (prefers-color-scheme: dark) {
-            body { background: #141210 !important; color: #f7f4ec !important; }
+            body { background: #0a0a0a !important; color: #ffffff !important; }
             .ge-btn { background: #ef5350 !important; }
             .ge-muted { color: #a8a29a !important; }
           }
