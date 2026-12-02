@@ -115,12 +115,12 @@ details.tv{margin:14px 0 0;font-size:13px;color:var(--t2)}
 details.tv summary{cursor:pointer;font-weight:500}
 table.tv{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
 table.tv th,table.tv td{padding:4px 12px 4px 0;text-align:left;border-bottom:1px solid var(--grid)}
-.pin{position:absolute;width:26px;height:26px;border-radius:50%;background:var(--seal);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(255,255,255,.9);z-index:3}
+.pin{position:absolute;width:26px;height:26px;border-radius:50%;background:#1a1a1a;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(255,255,255,.9);z-index:3}
 .illus{font-size:12px;color:var(--t2);padding:0 24px 18px}
 .decisions{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;margin-top:28px}
 .decisions div{border-top:1px solid var(--border);padding-top:14px}
 .decisions h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;line-height:1.35;margin-bottom:6px}
-.decisions h3 span{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--seal);color:#fff;font-size:13px;align-items:center;justify-content:center;margin-right:8px;vertical-align:1px}
+.decisions h3 span{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums;margin-right:10px}
 .decisions p{font-size:16px;color:var(--muted);margin:0}
 .result{margin-top:20px;border:2px dashed var(--result-br);background:var(--result-bg);border-radius:10px;padding:22px 24px}
 .result .big{font-family:Inter,sans-serif;font-weight:700;font-size:42px;line-height:1;color:var(--result-ink)}
@@ -153,7 +153,7 @@ footer{margin:72px 0 56px;padding-top:24px;border-top:1px solid var(--border);co
 .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 32px;margin:22px 0 0;padding:0;list-style:none}
 .notes li{border-top:1px solid var(--border);padding-top:12px;font-size:16px;line-height:1.55;min-width:0}
 .notes b{font-weight:600}
-.notes .n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--seal);color:#fff;font-size:12.5px;font-weight:700;align-items:center;justify-content:center;margin-right:8px;vertical-align:1px}
+.notes .n{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums;margin-right:8px}
 .notes.two{grid-template-columns:1fr 1fr}
 .thenrow{display:grid;grid-template-columns:1fr 180px;gap:16px;align-items:start;max-width:1100px}
 .thenrow img{width:100%;display:block;border:1px solid var(--border);border-radius:8px;background:#fff}
@@ -357,7 +357,7 @@ body{font-size:18px}
 #try{scroll-margin-top:120px}
 
 .chead{display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:980px}
-.chead .num{font-size:56px;line-height:1;color:var(--seal);font-weight:700;margin-bottom:4px}
+.chead .num{font-size:56px;line-height:1;color:var(--muted);font-weight:700;margin-bottom:4px}
 .chead .ck{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted)}
 .chead h2{font-size:38px;line-height:1.15;margin:4px 0 0;text-wrap:balance}
 .csum{font-size:19px;color:var(--muted);max-width:760px;margin:16px 0 0;line-height:1.6}
@@ -369,7 +369,7 @@ body{font-size:18px}
 .shots.n3{grid-template-columns:repeat(3,1fr)}
 .shot{margin:0;min-width:0}
 .zoom{position:relative;display:block;width:100%;padding:0;border:1px solid var(--border);border-radius:8px;background:#fff;cursor:zoom-in;overflow:visible}
-.zoom img{width:100%;display:block;border-radius:8px}
+.zoom img{width:100%;height:auto;display:block;border-radius:8px}
 .zoom:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
 .zoom .pin,.shot .pin{transform:translate(-50%,-50%)}
 .shots.n3 .pin{width:22px;height:22px;font-size:12px}
@@ -384,7 +384,7 @@ body{font-size:18px}
 .changes td:first-child{width:40px;padding-right:8px}
 .changes td:nth-child(2){color:var(--muted);width:44%}
 .changes b{color:var(--ink);font-weight:600}
-.changes .n{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--seal);color:#fff;font-size:12.5px;font-weight:700;align-items:center;justify-content:center}
+.changes .n{color:var(--muted);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
 .lb[hidden]{display:none}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.86);display:grid;place-items:center;padding:24px}
 .lb img{max-width:94vw;max-height:84vh;border-radius:8px;background:#fff}
