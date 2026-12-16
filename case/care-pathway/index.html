@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Cancer Care Dashboards, Revisited | Allen Kang</title><meta name="robots" content="noindex"><meta name="description" content="Dashboards for clinicians tracking cancer patients and for the teams running cancer conferences, and what I would have done differently: four interactive redesigns and one system-level fix."><meta property="og:type" content="article"><meta property="og:title" content="Cancer Care Dashboards, Revisited | Allen Kang"><meta property="og:description" content="Dashboards for clinicians tracking cancer patients and for the teams running cancer conferences, and what I would have done differently: four interactive redesigns and one system-level fix."><meta property="og:image" content="https://allenkang.com/case-studies/care-pathway/cover-v3.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0"><div style="background:#111;color:#eee;font:500 14px/1 Inter,system-ui,sans-serif;padding:12px 0"><div style="max-width:1152px;margin:0 auto;padding:0 24px;display:flex;gap:18px;align-items:center"><a href="/work" style="color:#fff;text-decoration:none;font-weight:600"><svg aria-hidden="true" width="0.95em" height="0.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em;margin-right:4px"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>All work</a></div></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Cancer Care Dashboards, Revisited | Allen Kang</title><meta name="robots" content="noindex"><meta name="description" content="Dashboards for clinicians tracking cancer patients and for the teams running cancer conferences, and what I would have done differently: four interactive redesigns and one system-level fix."><meta property="og:type" content="article"><meta property="og:title" content="Cancer Care Dashboards, Revisited | Allen Kang"><meta property="og:description" content="Dashboards for clinicians tracking cancer patients and for the teams running cancer conferences, and what I would have done differently: four interactive redesigns and one system-level fix."><meta property="og:image" content="https://allenkang.com/case-studies/care-pathway/cover-v3.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<script>(function(){try{var h=new Date().getHours(),o=sessionStorage.getItem('themeOverride');var d=o!==null?o==='dark':(h<7||h>=19);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
 <style>
 :root{--paper:#ffffff;--ink:#1a1a1a;--muted:#55585d;--border:#e3e3e3;--seal:#cd2e3a;--need:#fff1b8;--needink:#5a4300;
   --card:#ffffff;--stage:#eeeeee;--banner-bg:#1a1a1a;--banner-fg:#fafafa;--result-bg:#fffaf0;--result-br:#cdbb7a;--result-ink:#b39a46;--part:#e9dfb7;
@@ -12,7 +13,7 @@ body{font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.7;font-
 .wrap{max-width:1152px;margin:0 auto;padding:0 24px}
 .narrow{max-width:720px}
 a{color:inherit}
-h1,h2{font-family:"Playfair Display",Georgia,serif;margin:0}h3{margin:0}
+h1,h2{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif;margin:0}h3{margin:0}
 .banner{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--banner-bg);color:var(--banner-fg);font-size:14px;padding:10px 0}
 .banner .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .banner b{background:var(--need);color:var(--needink);padding:2px 8px;border-radius:4px;font-size:12px;letter-spacing:.08em}
@@ -55,7 +56,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.5}
 .kpi .v{font-size:28px;font-weight:600;line-height:1.15;margin-top:2px}
 /* metric tabs: the counts double as the filter for the panels below */
 .mstrip{display:grid;grid-template-columns:1fr 196px;gap:28px;padding:20px 24px 4px;align-items:stretch}
-.mtabs{display:grid;grid-template-columns:1.5fr 1fr 1fr;border:1px solid var(--grid);border-radius:10px;overflow:hidden;background:#fff}
+.mtabs{display:grid;grid-template-columns:1.5fr 1fr 1fr;min-height:152px;border:1px solid var(--grid);border-radius:10px;overflow:hidden;background:#fff}
 .mtab{appearance:none;border:0;background:transparent;font:inherit;color:inherit;text-align:left;padding:14px 18px 16px;cursor:pointer;position:relative;display:flex;flex-direction:column;transition:background-color .15s}
 .mtab+.mtab{border-left:1px solid var(--grid)}
 .mtab:hover{background:#fafaf7}
@@ -221,7 +222,7 @@ footer{margin:72px 0 56px;padding-top:24px;border-top:1px solid var(--border);co
 .bul{margin:4px 0 6px}
 .wscale{font-size:12px;color:var(--t2);margin:-6px 0 10px}
 .gplot{margin-top:6px}
-.cols{align-items:start}
+.cols{align-items:stretch}
 .method{margin-top:16px;font-size:14px;color:var(--muted);max-width:900px}
 
 /* ---- v4: interactive sections ---- */
@@ -284,7 +285,7 @@ body{font-size:18px}
 .banner{position:static}
 .cnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);border-bottom:1px solid var(--border)}
 .cnav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
-.cnav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.cnav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);padding:6px 12px;border-radius:10px;white-space:nowrap}
 .cnav a[aria-current="true"]{background:var(--ink);color:var(--paper)}
 .cnav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px;margin-top:22px}
@@ -334,7 +335,8 @@ body{font-size:18px}
 .partdiv h2{font-size:30px;margin:8px 0 14px}
 .partdiv p{font-size:17px;line-height:1.6;margin:0 0 14px}
 .dots svg{display:block;overflow:visible;font-family:Inter,system-ui,sans-serif}
-.dots circle{cursor:pointer;transition:opacity .2s}
+.dots circle{cursor:pointer;transition:opacity .24s cubic-bezier(.2,0,0,1)}
+@media (prefers-reduced-motion: reduce){.dots circle{transition:none}}
 .dots circle:hover{stroke:#0b0b0b;stroke-width:1.5}
 .wbtn{all:unset;display:block;width:100%;cursor:pointer;box-sizing:border-box;border-radius:6px}
 .wbtn:hover .wtop b{text-decoration:underline}
@@ -358,18 +360,89 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
 /* Plain labels: no capitals with wide spacing, no numerals over headings. */
 .eyebrow,.meta dt,.kick,.story dt,.tag,.measures th,.mini dt,table.patterns th,.chead .ck,.phase,.partdiv .ck,.changes th{text-transform:none;letter-spacing:0}
 *::before{text-transform:none !important;letter-spacing:0 !important}
-.film{margin:28px 0 0;max-width:880px}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;border:1px solid var(--border);background:var(--stage)}.film figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .endlinks{border-top:1px solid var(--border);margin-top:72px;padding:28px 0 56px;font-size:15px}.endlinks .wrap{display:flex;flex-wrap:wrap;gap:10px 28px}.endlinks a{color:inherit;text-underline-offset:4px}
+
+/* Matches the rest of allenkang.com: the site header, Schibsted Grotesk at 600,
+   plain labels at 500, the case details under the summary, the teal night. */
+/* Wide windows: the chapters run down the left, the same list as every other
+   case study (components/alt/page-index.css). Below 1200px they stay on top. */
+@media(min-width:1200px){
+.topstack .cnav{position:fixed;top:168px;left:32px;width:200px;max-height:calc(100vh - 192px);overflow-y:auto;border:0;background:none}
+.cnav .wrap{display:grid;gap:8px;max-width:none;padding:0;overflow:visible}
+.cnav .wrap::before{content:"On this page";color:var(--muted);font-size:14px;line-height:20px}
+.cnav a,.cnav a[aria-current="true"]{position:relative;padding:0 0 0 16px;border-radius:4px;background:none;font-weight:400;line-height:20px;white-space:normal}
+.cnav a:hover,.cnav a[aria-current="true"]{color:var(--ink)}
+.cnav a[aria-current="true"]::before{content:"";position:absolute;top:7px;left:0;width:6px;height:6px;border-radius:50%;background:var(--seal)}
+.tryband .wrap,.banner .wrap,.topstack~.wrap,.topstack~main .wrap,.endlinks .wrap{width:min(1152px,calc(100% - 240px));margin-left:max(240px,calc((100% - 1152px)/2));margin-right:0}
+.chapter{scroll-margin-top:24px}
+#try{scroll-margin-top:24px}
+}
+/* The working screens are 1000px wide, so beside the list they shrink a little
+   on a laptop rather than run off the edge. */
+@media(min-width:1200px) and (max-width:1359px){
+.stage{padding:16px}
+.stage>:is(.app,.kapp,.klist,.gcard){zoom:.88}
+}
+@media(min-width:1280px) and (max-width:1359px){
+.stage>:is(.app,.kapp,.klist,.gcard){zoom:.95}
+}
+header.hero{display:flex;flex-direction:column;align-items:flex-start}
+header.hero>*{order:5}
+.hero .back{order:0;font-size:14px;color:var(--muted);text-decoration:none;margin-bottom:28px}
+.hero .back:hover{color:var(--ink)}
+.hero h1{order:1;margin-top:0}
+.hero .sub{order:2}
+.hero .eyebrow{order:3;margin-top:16px;font-size:14px;font-weight:400}
+.hero .meta{order:4;align-self:stretch}
+h1{font-weight:600;letter-spacing:-.01em}
+h2{font-weight:600;letter-spacing:-.01em}
+.eyebrow,.meta dt,.kick,.story dt,.tag,.measures th,.mini dt,table.patterns th,.chead .ck,.phase,.changes th,.glance::before{font-weight:500}
+.chead .num{font-weight:500}
+.result .big,.kpi.hero .v{font-weight:600}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#0d1211;--ink:#e2e8e4;--muted:#94a19c;--border:#26332f;--card:#141b19;--stage:#141b19;--banner-bg:#080c0b;--banner-fg:#e2e8e4}}
+:root[data-theme="dark"]{--paper:#0d1211;--ink:#e2e8e4;--muted:#94a19c;--border:#26332f;--card:#141b19;--stage:#141b19;--banner-bg:#080c0b;--banner-fg:#e2e8e4;color-scheme:dark}
+
+/* ---- phone layout: overview ---- */
+.phonehint{display:none}
+@media(max-width:760px){
+.phonehint{display:block;font-size:14.5px;color:var(--muted);margin:0 0 12px}
+.stage:has(> .fluid){padding:12px}
+.app.fluid{min-width:0;width:auto}
+.fluid .appbar{flex-wrap:wrap;gap:8px;padding:14px 16px}
+.fluid .filters{flex-wrap:wrap}
+.fluid .mstrip{grid-template-columns:1fr;gap:16px;padding:12px 12px 4px}
+.fluid .mtabs{grid-template-columns:1fr 1fr;min-height:0}
+.fluid .mtab{padding:12px 14px 14px}
+.fluid .mtab.hero{grid-column:1/-1;border-bottom:1px solid var(--grid)}
+.fluid .mtab+.mtab{border-left:0}
+.fluid .mtab:nth-child(3){border-left:1px solid var(--grid)}
+.fluid .mtab .v{font-size:28px}
+.fluid .mrow{margin-top:2px}
+.fluid .mctx{gap:8px}
+.fluid .fbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:14px 12px 2px}
+.fluid .fbar::-webkit-scrollbar{display:none}
+.fluid .fbar>*{flex:none}
+.fluid .cols{grid-template-columns:1fr;gap:12px;padding:14px 12px 8px}
+.fluid .card{padding:16px 14px;min-width:0}
+.fluid [data-more]{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+.fluid .bul svg{width:100%;height:auto}
+.fluid>.pin{display:none}
+.fluid .illus{padding:0 12px 16px}
+}
 </style>
+<link rel="stylesheet" href="/case/site-header.css">
+<header class="sitebar"><div class="wrap"><a class="sb-home" href="/" aria-label="Allen Kang (mooque), go to home"><img src="/stickers/seal.png" alt="" width="22" height="22"><span>Allen Kang</span></a><nav aria-label="Primary"><a href="/work" aria-current="page">Work</a><a href="/playground">Playground</a><a href="/about">About</a><a href="/resume">Résumé</a></nav><button class="sb-btn" id="sb-theme" type="button" aria-label="Switch to dark mode"><svg class="sb-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.5"/><path d="M8 1.5v1M8 13.5v1M1.5 8h1M13.5 8h1M3.4 3.4l.7.7M11.9 11.9l.7.7M3.4 12.6l.7-.7M11.9 4.1l.7-.7"/></svg><svg class="sb-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.2A5.5 5.5 0 1 1 6.8 2.5 4.5 4.5 0 0 0 13.5 9.2Z"/></svg></button><button class="sb-btn sb-menu" id="sb-menu" type="button" aria-label="Navigation menu" aria-haspopup="dialog"><span></span><span></span><span></span></button></div></header>
+<dialog class="sb-sheet" id="sb-sheet" aria-label="Navigation"><a href="/work" aria-current="page">Work</a><a href="/playground">Playground</a><a href="/about">About</a><a href="/resume">Résumé</a></dialog>
+<script src="/case/site-header.js"></script>
 <div class="topstack"><div class="tryband"><div class="wrap"><span class="tt">I rebuilt these dashboards as working redesigns you can click through.</span><a href="#try">Try the interactive version <svg aria-hidden="true" width="0.95em" height="0.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div></div>
 <nav class="cnav" aria-label="Chapters"><div class="wrap"><a href="#overview" aria-current="false">Overview</a><a href="#patient" aria-current="false">Patient view</a><a href="#pathway" aria-current="false">Care pathway</a><a href="#conferences" aria-current="false">Conferences</a><a href="#regions" aria-current="false">Regions</a><a href="#patterns" aria-current="false">Patterns</a><a href="#proof" aria-current="false">Proof</a></div></nav></div>
 <div class="banner"><div class="wrap"><span>Names, IDs, hospitals and logos in the original screens are blurred. Click any original screen to enlarge it.</span></div></div>
 <div class="wrap">
 <header class="hero" id="overview" data-spy>
+  <a class="back" href="/work">&larr; All work</a>
   <div class="eyebrow">Case study &middot; Healthcare &middot; Data visualization</div>
   <h1>Cancer Care Dashboards, Revisited</h1>
   <p class="sub">I designed dashboards for MyJourney, a cancer-care platform for clinicians, staff and patients. This is what I would have done differently, knowing what I know now.</p>
-  <figure class="film"><video controls playsinline preload="none" poster="/films/care-pathway-dashboards.jpg" width="1920" height="1080" aria-label="Cancer Care Dashboards, Revisited, the short version. A silent film of 58 seconds."><source src="/films/care-pathway-dashboards.mp4" type="video/mp4"></video><figcaption>The short version: 58 seconds, no sound. Made with AI tools from this page, in its own words and screens.</figcaption></figure>
   <dl class="meta">
     <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
     <div><dt>Client</dt><dd>MyJourney</dd></div>
@@ -383,7 +456,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   </div>
   <dl class="mini" style="margin-top:44px">
     <dt>Stakes</dt><dd>MyJourney was founded by breast cancer surgeon <a href="https://www.bpao.org/news/bridging-technology-and-oncology-dr-fahima-osmans-approach-to-breast-cancer-care">Dr. Fahima Osman</a> to guide patients from diagnosis through survivorship. The danger in that work is a quiet gap: a patient waiting between steps, or a case that never reaches the conference.</dd>
-    <dt>Tension</dt><dd>Clinicians and staff needed the whole picture and an answer to "who needs us today?" Dense tables and colorful charts gave the first and buried the second.</dd>
+    <dt>Tension</dt><dd>Clinicians and staff needed the whole picture and an answer to "who needs us today?" Dense tables and colourful charts gave the first and buried the second.</dd>
     <dt>Easy path</dt><dd>Fix each screen as it came up. That is roughly what I did.</dd>
     <dt>The call</dt><dd>Today I would lead each screen with the question it answers, and fix the repeating mistakes once, in the system.</dd>
     <dt>Result</dt><dd>My redesign was never tested; funding ran out first. Below is how I would measure it, against the live tool&rsquo;s published usability score as the bar to beat.</dd>
@@ -396,6 +469,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <div class="shots" style="grid-template-columns:minmax(0,1fr) 190px"><figure class="shot"><button class="zoom" type="button" data-cap="Original journey stepper" aria-label="Enlarge: Original journey stepper"><img src="assets/then-stepper.png" alt="Original stepper: diagnosis and chemotherapy done, surgery current" loading="lazy"><span class="pin" style="left:54%;top:36%">1</span></button><figcaption>Original journey stepper</figcaption></figure><figure class="shot"><button class="zoom" type="button" data-cap="Original progress ring" aria-label="Enlarge: Original progress ring"><img src="assets/then-ring.png" alt="Ring reading 15 days of 28" loading="lazy"><span class="pin" style="left:80%;top:20%">2</span></button><figcaption>Original progress ring</figcaption></figure></div>
   <div class="phase after" id="try">After</div>
   <p class="try"><b>Try it</b>Switch between patients, or pick anyone from the clinic view in the next section.</p>
+  <p class="phonehint">Swipe sideways to see the whole screen, or open this page on a computer to try it.</p>
   <div class="stage" id="timeline"><div class="gcard">
   <div class="fbar" id="ptbar" style="margin-bottom:16px"><span class="fl">Patient</span></div>
   <div class="gh"><h4 id="gtitle">Surgery is 8 days past its 28-day target</h4><span class="late" id="gchip">Day 36 in stage</span></div>
@@ -411,7 +485,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <div class="shots"><figure class="shot"><button class="zoom" type="button" data-cap="Original dashboard. Names and logo blurred." aria-label="Enlarge: Original dashboard. Names and logo blurred."><img src="assets/then-dashboard.png" alt="Original dashboard with a donut chart, six rainbow stage cards and a status table" loading="lazy"><span class="pin" style="left:50.8%;top:10.9%">1</span><span class="pin" style="left:97.6%;top:40.9%">2</span><span class="pin" style="left:51.6%;top:54.5%">3</span></button><figcaption>Original dashboard. Names and logo blurred.</figcaption></figure></div>
   <div class="phase after">After</div>
   <p class="try"><b>Try it</b>Click a number or a stage to filter. Click any dot, or a patient in the list, to open their timeline above.</p>
-  <div class="stage"><div class="app">
+  <div class="stage"><div class="app fluid">
   <div class="appbar"><h3>Care pathway overview</h3><div class="filters"><span class="chip">Clinic: All</span><span class="chip">Pathway: All plans</span></div></div>
   <div class="mstrip">
     <div class="mtabs" role="group" aria-label="Show patients">
@@ -432,7 +506,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
     </div>
     <div class="card">
       <h4 class="ins" id="waitstitle">Longest waits, all stages</h4>
-      <div class="d">Days past target. The tick is the median for that stage. Click a patient to see their timeline.</div>
+      <div class="d" id="waitsdesc">Days past target. The tick is the median for that stage. Click a patient to see their timeline.</div>
       <ul class="waits" id="waits"></ul>
       <div class="wcount" id="wcount"></div>
     </div>
@@ -442,7 +516,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <span class="pin" style="left:-13px;top:350px">2</span>
   <span class="pin" style="right:-13px;top:350px">3</span>
 </div></div>
-  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>The donut says 158 patients; the stage cards add to 175.</b> It only reconciles if three stages use totals and two use delayed counts.</td><td><b>One number leads.</b> 106 of 175 patients are past target, with a 12-week trend. Every total reconciles.</td></tr><tr><td><span class="n">2</span></td><td><b>Six rainbow hues for an ordered sequence.</b> Amber means Radiation in one place and "Attention" in another. "10/12" is never labeled.</td><td><b>One dot per patient, one blue ramp.</b> Position is lateness, nobody disappears into a bar, and the title states the finding.</td></tr><tr><td><span class="n">3</span></td><td><b>Status with no rule.</b> Why is 18 days "Attention" and 26 "Delayed"? Pale pills, tint on tint.</td><td><b>Bullet graphs.</b> Days past target against visible bands and the stage median.</td></tr></tbody></table>
+  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>The donut says 158 patients; the stage cards add to 175.</b> It only reconciles if three stages use totals and two use delayed counts.</td><td><b>One number leads.</b> 106 of 175 patients are past target, with a 12-week trend. Every total reconciles.</td></tr><tr><td><span class="n">2</span></td><td><b>Six rainbow hues for an ordered sequence.</b> Amber means Radiation in one place and "Attention" in another. "10/12" is never labelled.</td><td><b>One dot per patient, one blue ramp.</b> Position is lateness, nobody disappears into a bar, and the title states the finding.</td></tr><tr><td><span class="n">3</span></td><td><b>Status with no rule.</b> Why is 18 days "Attention" and 26 "Delayed"? Pale pills, tint on tint.</td><td><b>Bullet graphs.</b> Days past target against visible bands and the stage median.</td></tr></tbody></table>
 </section><section class="chapter" id="conferences" data-spy>
   <div class="partdiv"><h2>The conference tool</h2>
   <p>The second product served a smaller, more specialized group. Before a patient&rsquo;s treatment is set, their case goes to a <b>multidisciplinary cancer conference (MCC)</b>: surgeons, medical and radiation oncologists, pathologists, radiologists and nurse navigators review it together and agree on a plan. Coordinators run these sessions every week for each cancer type, and program leads report on them by hospital and region.</p>
@@ -453,6 +527,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <div class="shots n3"><figure class="shot"><button class="zoom" type="button" data-cap="Overview" aria-label="Enlarge: Overview"><img src="assets/then-mcc-overview.webp" alt="Original conference overview with a five-line chart and attendee list. Names blurred." loading="lazy"><span class="pin" style="left:48%;top:38%">1</span><span class="pin" style="left:82.5%;top:4%">2</span><span class="pin" style="left:72%;top:52%">3</span><span class="pin" style="left:21%;top:15%">5</span></button><figcaption>Overview</figcaption></figure><figure class="shot"><button class="zoom" type="button" data-cap="Expanded patient table" aria-label="Enlarge: Expanded patient table"><img src="assets/then-mcc-patients.webp" alt="Original expanded patient table. Names blurred." loading="lazy"><span class="pin" style="left:20.5%;top:70%">4</span><span class="pin" style="left:41%;top:26%">4</span></button><figcaption>Expanded patient table</figcaption></figure><figure class="shot"><button class="zoom" type="button" data-cap="Cancer-type portal" aria-label="Enlarge: Cancer-type portal"><img src="assets/then-mcc-portal.webp" alt="Original cancer-type portal. Names blurred." loading="lazy"><span class="pin" style="left:37%;top:3.8%">2</span><span class="pin" style="left:13.5%;top:34%">2</span></button><figcaption>Cancer-type portal</figcaption></figure></div>
   <div class="phase after">After</div>
   <p class="try"><b>Try it</b>Pick a cancer type and watch every panel follow. Open a patient row. Hover the trend line.</p>
+  <p class="phonehint">Swipe sideways to see the whole screen, or open this page on a computer to try it.</p>
   <div class="stage"><div class="app">
   <div class="appbar"><h3>Cancer conferences</h3><div class="filters"><span class="chip">August 2021 to July 2022</span></div></div>
   <div class="fbar" id="typebar"><span class="fl">Cancer type</span></div>
@@ -462,7 +537,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
     <div class="kpi"><div class="l">Waiting for conference review</div><div class="v" id="k3v"></div><div class="ksub">patients, across all upcoming sessions</div></div>
   </div>
   <div class="cols c2">
-    <div class="card"><h4 class="ins" id="trendtitle"></h4><div class="d">Cases discussed per month. Other cancer types in gray for context.</div><div id="trend" class="plot"></div></div>
+    <div class="card"><h4 class="ins" id="trendtitle"></h4><div class="d">Cases discussed per month. Other cancer types in grey for context.</div><div id="trend" class="plot"></div></div>
     <div class="card"><h4 class="ins">Attendance by specialty</h4><div class="d">Share of sessions attended, last 12 months. Line marks the 80% target.</div><div id="attend" class="plot"></div><div class="status" id="attendstatus"></div></div>
   </div>
   <div class="full"><div class="card">
@@ -474,7 +549,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <span class="pin" style="left:-13px;top:300px">2</span>
   <span class="pin" style="right:-13px;top:300px">3</span>
 </div></div>
-  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>Five hues, one tangle.</b> The lines cross constantly, so no trend reads.</td><td><b>One highlighted line.</b> The other types stay gray for context, and the title states the change.</td></tr><tr><td><span class="n">2</span></td><td><b>Filters that don't filter.</b> The view says August 2021 to July 2022; the chart shows January to December 2022. The portal is titled Breast while its filter says Urologic.</td><td><b>One filter drives every panel.</b> Counts, trend, attendance and table all follow the cancer type, and the counts add up to the total.</td></tr><tr><td><span class="n">3</span></td><td><b>The same people again and again.</b> The attendee list repeats three clinicians, with avatar colors that mean nothing.</td><td><b>Attendance by specialty against an 80% target.</b> Each specialty once; the status line names who is below target.</td></tr><tr><td><span class="n">4</span></td><td><b>Rows that change their story.</b> The table repeats rows, mixes cancer type with receptor status, and a "Rectal" case becomes "Urologic" when opened.</td><td><b>Separate receptor column, expandable rows.</b> Each row opens to the patient's pathway and the conference recommendation.</td></tr><tr><td><span class="n">5</span></td><td><b>"75/96" with no label.</b> Seventy-five of ninety-six what?</td><td><b>"28 of 34 cases discussed this week,"</b> with a meter and the percentage spelled out.</td></tr></tbody></table>
+  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>Five hues, one tangle.</b> The lines cross constantly, so no trend reads.</td><td><b>One highlighted line.</b> The other types stay grey for context, and the title states the change.</td></tr><tr><td><span class="n">2</span></td><td><b>Filters that don't filter.</b> The view says August 2021 to July 2022; the chart shows January to December 2022. The portal is titled Breast while its filter says Urologic.</td><td><b>One filter drives every panel.</b> Counts, trend, attendance and table all follow the cancer type, and the counts add up to the total.</td></tr><tr><td><span class="n">3</span></td><td><b>The same people again and again.</b> The attendee list repeats three clinicians, with avatar colours that mean nothing.</td><td><b>Attendance by specialty against an 80% target.</b> Each specialty once; the status line names who is below target.</td></tr><tr><td><span class="n">4</span></td><td><b>Rows that change their story.</b> The table repeats rows, mixes cancer type with receptor status, and a "Rectal" case becomes "Urologic" when opened.</td><td><b>Separate receptor column, expandable rows.</b> Each row opens to the patient's pathway and the conference recommendation.</td></tr><tr><td><span class="n">5</span></td><td><b>"75/96" with no label.</b> Seventy-five of ninety-six what?</td><td><b>"28 of 34 cases discussed this week,"</b> with a meter and the percentage spelled out.</td></tr></tbody></table>
 </section><section class="chapter" id="regions" data-spy>
   <div class="chead"><h2>Decide the question before the chart</h2></div>
   <p class="csum">For program leads comparing hospitals across a region: where conference sessions happen, and how many.</p>
@@ -482,6 +557,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <div class="shots n2"><figure class="shot"><button class="zoom" type="button" data-cap="Wireframe" aria-label="Enlarge: Wireframe"><img src="assets/then-mcc-wireframe.webp" alt="Original wireframe with a box reading insert graph here. Names and IDs blurred." loading="lazy"><span class="pin" style="left:37%;top:33%">1</span></button><figcaption>Wireframe</figcaption></figure><figure class="shot"><button class="zoom" type="button" data-cap="As shipped. Hospital names and IDs blurred." aria-label="Enlarge: As shipped. Hospital names and IDs blurred."><img src="assets/then-mcc-region.webp" alt="Original regional view with a vertical bar chart and hospital table" loading="lazy"><span class="pin" style="left:52%;top:74%">2</span><span class="pin" style="left:88%;top:5.2%">3</span><span class="pin" style="left:16%;top:73%">3</span><span class="pin" style="left:25%;top:24%">4</span></button><figcaption>As shipped. Hospital names and IDs blurred.</figcaption></figure></div>
   <div class="phase after">After</div>
   <p class="try"><b>Try it</b>Change the region. The title, bars, average and patient list all update.</p>
+  <p class="phonehint">Swipe sideways to see the whole screen, or open this page on a computer to try it.</p>
   <div class="stage"><div class="app">
   <div class="appbar"><h3>Breast cancer conferences by region</h3><div class="filters"><label class="sl" for="region">Region <select id="region"></select></label><span class="chip">January to March 2022</span></div></div>
   <div class="cols c2">
@@ -503,12 +579,12 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
       <tr><td>Unlabeled fractions</td><td>"10/12" on stage cards</td><td>"75/96" on session counts</td><td>A count component that won't render without a label for its denominator</td></tr>
       <tr><td>Filters that don't filter</td><td>Status labels with no stated rule</td><td>Date range, quarter and cancer type disagree with the data shown</td><td>One filter state every panel reads, echoed in each title</td></tr>
       <tr><td>The same data twice</td><td>Donut and cards disagree on the total</td><td>Bar chart repeats the table; attendees and rows repeat</td><td>One source per number, de-duplicated before it reaches the screen</td></tr>
-      <tr><td>Color without meaning</td><td>Six rainbow stage hues</td><td>Five line hues, random avatar colors</td><td>Color only when it encodes something: one ramp for lateness, one accent for focus</td></tr>
+      <tr><td>Colour without meaning</td><td>Six rainbow stage hues</td><td>Five line hues, random avatar colours</td><td>Colour only when it encodes something: one ramp for lateness, one accent for focus</td></tr>
     </tbody></table></div>
   <div class="four4">
     <div><b>A headline number must reconcile.</b>One mismatch costs the whole screen its credibility.</div>
     <div><b>Show time as time.</b>If lateness is the problem, lateness is the shape.</div>
-    <div><b>Never let color be the only signal.</b>If urgency can't be read in grayscale, someone will miss it.</div>
+    <div><b>Never let colour be the only signal.</b>If urgency can't be read in greyscale, someone will miss it.</div>
     <div><b>Fix the pattern, not the screen.</b>A mistake that repeats belongs in the system.</div>
   </div>
 </section><section class="chapter" id="proof" data-spy>
@@ -525,10 +601,10 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
     <tbody>
       <tr><td>Find the longest-waiting patient</td><td>Timed task, original against redesign</td><td>Under 5 seconds</td></tr>
       <tr><td>Name the busiest hospital in a region</td><td>One question per screen</td><td>5 of 5 correct</td></tr>
-      <tr><td>Spot a delayed patient in grayscale</td><td>Same screens, color removed</td><td>5 of 5</td></tr>
+      <tr><td>Spot a delayed patient in greyscale</td><td>Same screens, colour removed</td><td>5 of 5</td></tr>
       <tr><td>Usability of the redesigned dashboards</td><td>System Usability Scale, same staff roles</td><td>At or above the live tool's 81.3</td></tr>
     </tbody></table></div>
-  <p class="method">Method: charts built with Observable Plot. Bullet graphs after Stephen Few, sparkline after Edward Tufte, chart choices checked against the FT Visual Vocabulary, headline titles in the newsroom style. One blue ramp for lateness, checked for contrast and color-blind safety.</p>
+  <p class="method">Method: charts built with Observable Plot. Bullet graphs after Stephen Few, sparkline after Edward Tufte, chart choices checked against the FT Visual Vocabulary, headline titles in the newsroom style. One blue ramp for lateness, checked for contrast and colour-blind safety.</p>
   
 </section>
 <footer>All redesign data is illustrative.</footer>
@@ -588,33 +664,54 @@ const bands=["15+ days","8-14 days","1-7 days","On track"], fills={"15+ days":C.
 const rows=S.flatMap(s=>[["15+ days",s.a],["8-14 days",s.b],["1-7 days",s.c],["On track",s.t-s.a-s.b-s.c]].map(([band,v])=>({stage:s.n,band,v})));
 let stageSel=null, band="late", ptSel="PT-0938";
 const inBand=b=>band==="all"||(band==="15"?b==="15+ days":b!=="On track");
-function drawStack(){
-  const W=560,ML=136,MR=14,RH=60,MT=22,MB=34,H=MT+S.length*RH+MB,lo=-21,hi=30;
+let stackEls=null;
+function buildStack(){
+  // On phones the stage names move above their row so the dots get the full width.
+  const ph=matchMedia("(max-width:760px)").matches, box=document.getElementById("stack");
+  const W=ph?Math.max(260,box.clientWidth):560,ML=ph?6:136,MR=ph?10:14,RH=ph?78:60,MT=22,MB=40,H=MT+S.length*RH+MB,lo=ph?-14:-21,hi=30,DR=ph?3:3.4;
   const x=v=>ML+(Math.max(lo,Math.min(hi,v))-lo)/(hi-lo)*(W-ML-MR);
   const NS="http://www.w3.org/2000/svg", el=(t,a,txt)=>{const n=document.createElementNS(NS,t); for(const k in a) n.setAttribute(k,a[k]); if(txt!=null) n.textContent=txt; return n;};
   const svg=el("svg",{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Every patient in active treatment as a dot, by stage and days past target"});
-  [-14,-7,0,7,14,21,28].forEach(t=>{svg.appendChild(el("line",{x1:x(t),x2:x(t),y1:MT-6,y2:H-MB+4,stroke:t===0?"#52514e":"#e6e5e0","stroke-dasharray":t===0?"4,3":"",}));
+  const spans=ph?S.map((_,r)=>[MT+r*RH+18,MT+(r+1)*RH-8]):[[MT-6,H-MB+4]];
+  [-14,-7,0,7,14,21,28].forEach(t=>{spans.forEach(([y1,y2],i)=>svg.appendChild(el("line",{x1:x(t),x2:x(t),y1,y2:ph&&i===spans.length-1?H-MB+4:y2,stroke:t===0?"#52514e":"#e6e5e0","stroke-dasharray":t===0?"4,3":"",})));
     svg.appendChild(el("text",{x:x(t),y:H-MB+20,"text-anchor":"middle","font-size":"12",fill:"#52514e"},t>0?"+"+t:String(t)));});
   svg.appendChild(el("text",{x:x(0),y:MT-10,"text-anchor":"middle","font-size":"12","font-weight":"600",fill:"#0b0b0b"},"Target date"));
-  svg.appendChild(el("text",{x:ML,y:H-2,"font-size":"12",fill:"#52514e"},"\u2190 on track, days left"));
+  svg.appendChild(el("text",{x:ML,y:H-2,"font-size":"12",fill:"#52514e"},ph?"\u2190 on track":"\u2190 on track, days left"));
   svg.appendChild(el("text",{x:W-MR,y:H-2,"text-anchor":"end","font-size":"12",fill:"#52514e"},"days past target \u2192"));
-  S.forEach((st,r)=>{const cy=MT+r*RH+RH/2, on=!stageSel||st.n===stageSel, late=st.a+st.b+st.c;
-    svg.appendChild(el("text",{x:ML-14,y:cy-2,"text-anchor":"end","font-size":"13.5",fill:"#0b0b0b",opacity:on?1:.35},st.n));
-    svg.appendChild(el("text",{x:ML-14,y:cy+14,"text-anchor":"end","font-size":"12",fill:"#52514e",opacity:on?1:.35},late+" of "+st.t+" late"));
+  const labels={}, dots=[];
+  S.forEach((st,r)=>{const late=st.a+st.b+st.c, cy=ph?MT+r*RH+RH/2+7:MT+r*RH+RH/2;
+    if(ph){const t=el("text",{x:0,y:MT+r*RH+8,"font-size":"13.5",fill:"#0b0b0b"},st.n+"  ");
+      t.appendChild(el("tspan",{"font-size":"12",fill:"#52514e"},late+" of "+st.t+" late")); labels[st.n]=[t];}
+    else labels[st.n]=[el("text",{x:ML-14,y:cy-2,"text-anchor":"end","font-size":"13.5",fill:"#0b0b0b"},st.n),
+                  el("text",{x:ML-14,y:cy+14,"text-anchor":"end","font-size":"12",fill:"#52514e"},late+" of "+st.t+" late")];
+    labels[st.n].forEach(t=>svg.appendChild(t));
     const used={};
     P.filter(p=>p.stage===st.n).sort((a,b)=>a.past-b.past||a.id.localeCompare(b.id)).forEach(p=>{
       const cx=x(p.past), k=Math.round(cx/7), n=used[k]=(used[k]||0)+1;
-      const off=Math.max(-25,Math.min(25,(n%2?-1:1)*Math.floor(n/2)*6.4)), b=bandOf(p), sel=p.id===ptSel;
-      const c=el("circle",{cx,cy:cy+off,r:sel?5.5:3.4,fill:fills[b],stroke:sel?"#0b0b0b":"#fff","stroke-width":sel?2.5:.8,opacity:!on?.12:inBand(b)?1:.45});
+      const off=Math.max(-25,Math.min(25,(n%2?-1:1)*Math.floor(n/2)*6.4)), b=bandOf(p);
+      const c=el("circle",{cx,cy:cy+off,r:DR,fill:fills[b],stroke:"#fff","stroke-width":.8});
       c.appendChild(el("title",{},`${p.id} \u00b7 ${p.stage} \u00b7 ${p.past>0?p.past+" days past target":(-p.past)+" days left"}`));
-      c.addEventListener("click",()=>openPt(p.id)); svg.appendChild(c);});});
+      c.addEventListener("click",()=>openPt(p.id)); svg.appendChild(c); dots.push({p,b,c});});});
+  // The selected patient is drawn by one ring on top, so it never ghosts through a faded stage.
+  const ring=el("circle",{r:5.5,fill:"none",stroke:"#0b0b0b","stroke-width":2.5,"pointer-events":"none"});
+  svg.appendChild(ring);
+  stackEls={labels,dots,ring};
   document.getElementById("stack").replaceChildren(svg);}
+matchMedia("(max-width:760px)").addEventListener("change",()=>{stackEls=null; drawStack();});
+function drawStack(){if(!stackEls) buildStack();
+  S.forEach(st=>{const on=!stageSel||st.n===stageSel; stackEls.labels[st.n].forEach(t=>t.setAttribute("opacity",on?1:.35));});
+  let selOn=false;
+  stackEls.dots.forEach(({p,b,c})=>{const on=!stageSel||p.stage===stageSel, sel=p.id===ptSel;
+    c.setAttribute("opacity",!on?.12:inBand(b)?1:.45);
+    if(sel){stackEls.ring.setAttribute("cx",c.getAttribute("cx")); stackEls.ring.setAttribute("cy",c.getAttribute("cy")); stackEls.ring.setAttribute("fill",fills[b]); selOn=on;}});
+  stackEls.ring.setAttribute("opacity",selOn?1:0);}
 function drawWaits(){const all=P.filter(p=>(!stageSel||p.stage===stageSel)&&(band==="all"||(band==="15"?p.past>=15:p.past>0))).sort((a,b)=>b.past-a.past||a.id.localeCompare(b.id)), list=all.slice(0,6);
   document.getElementById("waitstitle").textContent=(band==="15"?"15+ days past target":"Longest waits")+(stageSel?(" in "+stageSel.toLowerCase()):", all stages");
+  document.getElementById("waitsdesc").textContent="Days past target. "+(stageSel?("The tick is the median, +"+med[stageSel]+" days."):"The tick is the median for that stage.")+" Click a patient to see their timeline.";
   document.getElementById("wcount").textContent=all.length>list.length?("Showing "+list.length+" of "+all.length+" patients"):"";
   const ul=document.getElementById("waits"); ul.innerHTML="";
   list.forEach(p=>{const li=document.createElement("li");
-    li.innerHTML=`<button type="button" class="wbtn"><div class="wtop"><b>${p.id}</b><span class="wd">${p.past>0?"+"+p.past+" days":"On track"}<span class="ws">${p.stage}, median +${med[p.stage]}</span></span></div><div class="bul plot"></div></button>`;
+    li.innerHTML=`<button type="button" class="wbtn"><div class="wtop"><b>${p.id}</b><span class="wd">${p.past>0?"+"+p.past+" days":"On track"}${stageSel?"":`<span class="ws">${p.stage}</span>`}</span></div><div class="bul plot"></div></button>`;
     li.querySelector("button").addEventListener("click",()=>openPt(p.id));
     const el=Plot.plot({width:296,height:22,margin:0,axis:null,style,x:{domain:[0,30]},
       marks:[Plot.rectX([{a:0,b:7},{a:7,b:14},{a:14,b:30}],{x1:"a",x2:"b",fill:(d,i)=>["#efeee9","#e4e3dd","#d6d5ce"][i]}),
@@ -626,10 +723,16 @@ function drawMetrics(){const ss=S.filter(s=>!stageSel||s.n===stageSel), sum=f=>s
     t=sum(s=>s.t), late=sum(s=>s.a+s.b+s.c), a15=sum(s=>s.a), where=stageSel?("in "+stageSel.toLowerCase()):"in active treatment",
     longest=Math.max(0,...P.filter(p=>!stageSel||p.stage===stageSel).map(p=>p.past)), fmt=n=>n.toLocaleString("en-US");
   const set=(id,v)=>{document.getElementById(id).textContent=v;};
-  set("mv-late",fmt(late)); set("ms-late","of "+fmt(t)+" patients "+where);
-  set("mv-15",fmt(a15)); set("ms-15",a15?("Longest wait "+longest+" days"):"No one this late");
-  set("mv-all",fmt(t)); set("ms-all",fmt(t-late)+" on track");
-  document.getElementById("mtrend").style.visibility=stageSel?"hidden":"visible";
+  const roll=(id,to)=>{const n=document.getElementById(id), from=+n.textContent.replace(/,/g,"");
+    if(n._raf) cancelAnimationFrame(n._raf);
+    if(from===to||!n.dataset.ready||matchMedia("(prefers-reduced-motion: reduce)").matches){n.textContent=fmt(to); n.dataset.ready=1; return;}
+    const t0=performance.now(), D=420, step=t=>{const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3);
+      n.textContent=fmt(Math.round(from+(to-from)*e)); if(k<1) n._raf=requestAnimationFrame(step);};
+    n._raf=requestAnimationFrame(step);};
+  roll("mv-late",late); set("ms-late","of "+fmt(t)+" patients "+where);
+  roll("mv-15",a15); set("ms-15",a15?("Longest wait "+longest+" days"):"No one this late");
+  roll("mv-all",t); set("ms-all",fmt(t-late)+" on track");
+  document.getElementById("mtrend").hidden=!!stageSel;
   document.querySelectorAll(".mtab").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.band===band)));}
 document.querySelectorAll(".mtab").forEach(b=>b.addEventListener("click",()=>{band=b.dataset.band; drawMetrics(); drawStack(); drawWaits();}));
 function setStage(v){stageSel=v; chips("stagebar",[[null,"All stages"],...S.map(s=>[s.n,s.n])],stageSel,setStage); drawMetrics(); drawStack(); drawWaits();}
@@ -770,5 +873,12 @@ if(links[0]) links[0].setAttribute("aria-current","true");
 addEventListener("scroll",()=>{if(scrollY<240){links.forEach(a=>a.setAttribute("aria-current","false")); links[0].setAttribute("aria-current","true");}},{passive:true});
 document.querySelectorAll("[data-spy]").forEach(s=>io.observe(s));
 })();
+</script>
+<script>
+/* phone: fade the right edge of sideways scrollers until you reach the end */
+(function(){const els=document.querySelectorAll(".fluid .fbar");
+function upd(e){const more=e.scrollWidth-e.clientWidth-e.scrollLeft>2; if(more) e.setAttribute("data-more",""); else e.removeAttribute("data-more");}
+els.forEach(e=>{e.addEventListener("scroll",()=>upd(e),{passive:true}); upd(e);});
+addEventListener("resize",()=>els.forEach(upd)); addEventListener("load",()=>els.forEach(upd));})();
 </script>
 </body></html>

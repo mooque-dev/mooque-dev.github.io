@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Keela Contacts | Allen Kang</title><meta name="robots" content="noindex"><meta name="description" content="The contact record a fundraiser opens before every call, redesigned to show what changed and what to do about it. Includes a working version of the design."><meta property="og:type" content="article"><meta property="og:title" content="Keela Contacts | Allen Kang"><meta property="og:description" content="The contact record a fundraiser opens before every call, redesigned to show what changed and what to do about it. Includes a working version of the design."><meta property="og:image" content="https://allenkang.com/case-studies/keela-contacts/cover-framed.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0"><div style="background:#111;color:#eee;font:500 14px/1 Inter,system-ui,sans-serif;padding:12px 0"><div style="max-width:1152px;margin:0 auto;padding:0 24px;display:flex;gap:18px;align-items:center"><a href="/" style="color:#fff;text-decoration:none;font-weight:600"><svg aria-hidden="true" width="0.95em" height="0.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em;margin-right:4px"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Allen Kang</a><a href="/work" style="color:#bbb;text-decoration:none">All work</a></div></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Keela Contacts | Allen Kang</title><meta name="robots" content="noindex"><meta name="description" content="The contact record a fundraiser opens before every call, redesigned to show what changed and what to do about it. Includes a working version of the design."><meta property="og:type" content="article"><meta property="og:title" content="Keela Contacts | Allen Kang"><meta property="og:description" content="The contact record a fundraiser opens before every call, redesigned to show what changed and what to do about it. Includes a working version of the design."><meta property="og:image" content="https://allenkang.com/case-studies/keela-contacts/cover-framed.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<script>(function(){try{var h=new Date().getHours(),o=sessionStorage.getItem('themeOverride');var d=o!==null?o==='dark':(h<7||h>=19);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();</script>
 <style>
 :root{--paper:#ffffff;--ink:#1a1a1a;--muted:#55585d;--border:#e3e3e3;--seal:#cd2e3a;--need:#fff1b8;--needink:#5a4300;
   --card:#ffffff;--stage:#eeeeee;--banner-bg:#1a1a1a;--banner-fg:#fafafa;--result-bg:#fffaf0;--result-br:#cdbb7a;--result-ink:#b39a46;--part:#e9dfb7;
@@ -12,7 +13,7 @@ body{font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.7;font-
 .wrap{max-width:1152px;margin:0 auto;padding:0 24px}
 .narrow{max-width:720px}
 a{color:inherit}
-h1,h2{font-family:"Playfair Display",Georgia,serif;margin:0}h3{margin:0}
+h1,h2{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif;margin:0}h3{margin:0}
 .banner{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--banner-bg);color:var(--banner-fg);font-size:14px;padding:10px 0}
 .banner .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .banner b{background:var(--need);color:var(--needink);padding:2px 8px;border-radius:4px;font-size:12px;letter-spacing:.08em}
@@ -333,7 +334,7 @@ body{font-size:18px}
 .banner{position:static}
 .cnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);border-bottom:1px solid var(--border)}
 .cnav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
-.cnav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.cnav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);padding:6px 12px;border-radius:10px;white-space:nowrap}
 .cnav a[aria-current="true"]{background:var(--ink);color:var(--paper)}
 .cnav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px;margin-top:22px}
@@ -397,19 +398,98 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
 /* Plain labels: no capitals with wide spacing, no numerals over headings. */
 .eyebrow,.meta dt,.kick,.story dt,.tag,.measures th,.mini dt,table.patterns th,.chead .ck,.phase,.partdiv .ck,.changes th{text-transform:none;letter-spacing:0}
 *::before{text-transform:none !important;letter-spacing:0 !important}
-.film{margin:28px 0 0;max-width:880px}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;border:1px solid var(--border);background:var(--stage)}.film figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .endlinks{border-top:1px solid var(--border);margin-top:72px;padding:28px 0 56px;font-size:15px}.endlinks .wrap{display:flex;flex-wrap:wrap;gap:10px 28px}.endlinks a{color:inherit;text-underline-offset:4px}
+
+/* Matches the rest of allenkang.com: the site header, Schibsted Grotesk at 600,
+   plain labels at 500, the case details under the summary, the teal night. */
+/* Wide windows: the chapters run down the left, the same list as every other
+   case study (components/alt/page-index.css). Below 1200px they stay on top. */
+@media(min-width:1200px){
+.topstack .cnav{position:fixed;top:168px;left:32px;width:200px;max-height:calc(100vh - 192px);overflow-y:auto;border:0;background:none}
+.cnav .wrap{display:grid;gap:8px;max-width:none;padding:0;overflow:visible}
+.cnav .wrap::before{content:"On this page";color:var(--muted);font-size:14px;line-height:20px}
+.cnav a,.cnav a[aria-current="true"]{position:relative;padding:0 0 0 16px;border-radius:4px;background:none;font-weight:400;line-height:20px;white-space:normal}
+.cnav a:hover,.cnav a[aria-current="true"]{color:var(--ink)}
+.cnav a[aria-current="true"]::before{content:"";position:absolute;top:7px;left:0;width:6px;height:6px;border-radius:50%;background:var(--seal)}
+.tryband .wrap,.banner .wrap,.topstack~.wrap,.topstack~main .wrap,.endlinks .wrap{width:min(1152px,calc(100% - 240px));margin-left:max(240px,calc((100% - 1152px)/2));margin-right:0}
+.chapter{scroll-margin-top:24px}
+#try{scroll-margin-top:24px}
+}
+/* The working screens are 1000px wide, so beside the list they shrink a little
+   on a laptop rather than run off the edge. */
+@media(min-width:1200px) and (max-width:1359px){
+.stage{padding:16px}
+.stage>:is(.app,.kapp,.klist,.gcard){zoom:.88}
+}
+@media(min-width:1280px) and (max-width:1359px){
+.stage>:is(.app,.kapp,.klist,.gcard){zoom:.95}
+}
+header.hero{display:flex;flex-direction:column;align-items:flex-start}
+header.hero>*{order:5}
+.hero .back{order:0;font-size:14px;color:var(--muted);text-decoration:none;margin-bottom:28px}
+.hero .back:hover{color:var(--ink)}
+.hero h1{order:1;margin-top:0}
+.hero .sub{order:2}
+.hero .eyebrow{order:3;margin-top:16px;font-size:14px;font-weight:400}
+.hero .meta{order:4;align-self:stretch}
+h1{font-weight:600;letter-spacing:-.01em}
+h2{font-weight:600;letter-spacing:-.01em}
+.eyebrow,.meta dt,.kick,.story dt,.tag,.measures th,.mini dt,table.patterns th,.chead .ck,.phase,.changes th,.glance::before{font-weight:500}
+.chead .num{font-weight:500}
+.result .big,.kpi.hero .v{font-weight:600}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#0d1211;--ink:#e2e8e4;--muted:#94a19c;--border:#26332f;--card:#141b19;--stage:#141b19;--banner-bg:#080c0b;--banner-fg:#e2e8e4}}
+:root[data-theme="dark"]{--paper:#0d1211;--ink:#e2e8e4;--muted:#94a19c;--border:#26332f;--card:#141b19;--stage:#141b19;--banner-bg:#080c0b;--banner-fg:#e2e8e4;color-scheme:dark}
+
+/* ---- phone layout: contact record and list ----
+   The record keeps its order of importance: who, what changed, then the details. */
+@media(max-width:760px){
+.stage:has(> :is(.kapp,.klist)){padding:12px}
+.kapp{display:block;min-width:0;width:auto}
+.knav,.kcrumb span:last-child{display:none}
+.kcrumb{padding:12px 16px}
+.ktabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:8px 12px}
+.ktabs::-webkit-scrollbar{display:none}
+.ktabs button{flex:none;min-height:40px}
+.kbody{display:flex;flex-direction:column;min-height:0}
+.kside{display:contents}
+.kav{margin-top:20px}
+.kacts .kbtn,.kinfo .kbtn{min-height:40px}
+.kcontent{order:1;padding:24px 16px}
+.kcards{grid-template-columns:1fr}
+.khl{order:2;margin:0 16px 16px}
+.kin{font-size:16px;width:100%}
+.ktoast{position:fixed;right:24px;bottom:24px;z-index:50}
+table.kt.kgifts{display:table;width:100%}
+table.kt.kgifts thead{display:table-header-group}
+table.kt.kgifts tbody{display:table-row-group}
+table.kt.kgifts tr{display:table-row}
+table.kt.kgifts td:nth-child(n){display:table-cell;margin:0;padding:10px 8px 10px 0;border-top:1px solid #eaecf0;font-weight:400;font-size:13px;color:inherit}
+.klist{min-width:0;width:auto;padding:18px 14px 8px}
+.klist .ksearch{margin-left:0;flex-basis:100%;width:100%;box-sizing:border-box;font-size:16px;padding:8px 12px;margin-top:4px}
+table.kt,table.kt tbody{display:block;border:0}
+table.kt thead{display:none}
+table.kt tr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:12px 0 12px 32px;border-top:1px solid #eaecf0}
+table.kt td{border:0;padding:0;font-size:13px}
+table.kt td:nth-child(1){flex-basis:100%;margin-left:-32px;font-size:14px;font-weight:500}
+table.kt td:nth-child(2){flex-basis:100%;color:#475467;overflow-wrap:anywhere;margin-top:-4px}
+table.kt td:nth-child(3),table.kt td:nth-child(6),table.kt td:empty{display:none}
+table.kt td.kempty{margin-left:-32px;padding:32px 0;font-weight:400}
+}
 </style>
+<link rel="stylesheet" href="/case/site-header.css">
+<header class="sitebar"><div class="wrap"><a class="sb-home" href="/" aria-label="Allen Kang (mooque), go to home"><img src="/stickers/seal.png" alt="" width="22" height="22"><span>Allen Kang</span></a><nav aria-label="Primary"><a href="/work" aria-current="page">Work</a><a href="/playground">Playground</a><a href="/about">About</a><a href="/resume">Résumé</a></nav><button class="sb-btn" id="sb-theme" type="button" aria-label="Switch to dark mode"><svg class="sb-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.5"/><path d="M8 1.5v1M8 13.5v1M1.5 8h1M13.5 8h1M3.4 3.4l.7.7M11.9 11.9l.7.7M3.4 12.6l.7-.7M11.9 4.1l.7-.7"/></svg><svg class="sb-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.2A5.5 5.5 0 1 1 6.8 2.5 4.5 4.5 0 0 0 13.5 9.2Z"/></svg></button><button class="sb-btn sb-menu" id="sb-menu" type="button" aria-label="Navigation menu" aria-haspopup="dialog"><span></span><span></span><span></span></button></div></header>
+<dialog class="sb-sheet" id="sb-sheet" aria-label="Navigation"><a href="/work" aria-current="page">Work</a><a href="/playground">Playground</a><a href="/about">About</a><a href="/resume">Résumé</a></dialog>
+<script src="/case/site-header.js"></script>
 <div class="topstack"><div class="tryband"><div class="wrap"><span class="tt">I rebuilt these screens as a working version you can click through.</span><a href="#try">Try the interactive version <svg aria-hidden="true" width="0.95em" height="0.95em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div></div>
 <nav class="cnav" aria-label="Chapters"><div class="wrap"><a href="#overview" aria-current="false">Overview</a><a href="#profile" aria-current="false">Contact record</a><a href="#list" aria-current="false">Contact list</a><a href="#shipped" aria-current="false">What shipped</a><a href="#refine" aria-current="false">Next iteration</a><a href="#proof" aria-current="false">Proof</a></div></nav></div>
 <div class="banner"><div class="wrap"><span>Demo data is illustrative. Every screen below is a working version of the design.</span></div></div>
 
 <div class="wrap">
 <header class="hero" id="overview" data-spy>
+  <a class="back" href="/work">&larr; All work</a>
   <div class="eyebrow">Case study &middot; Nonprofit CRM &middot; Product design</div>
   <h1>Keela Contacts</h1>
   <p class="sub">For a small nonprofit, the contact record is the CRM. The old page showed everything we knew about a donor. I redesigned it to show what changed, and what to do about it.</p>
-  <figure class="film"><video controls playsinline preload="none" poster="/films/keela-contacts.jpg" width="1920" height="1080" aria-label="Keela Contacts, the short version. A silent film of 36 seconds."><source src="/films/keela-contacts.mp4" type="video/mp4"></video><figcaption>The short version: 36 seconds, no sound. Made with AI tools from this page, in its own words and screens.</figcaption></figure>
   <dl class="meta">
     <div><dt>Role</dt><dd>Lead Product Designer</dd></div>
     <div><dt>Company</dt><dd>Keela</dd></div>
@@ -433,7 +513,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <div class="chead"><h2>Change before totals</h2></div>
   <p class="csum">The page a fundraiser opens before every call.</p>
   
-  <p class="try" id="try"><b>Try it</b>Switch tabs, hover the sparklines, add a to-do, or edit the contact and save.</p>
+  <p class="try" id="try"><b>Try it</b>Switch tabs, hover or touch the sparklines, add a to-do, or edit the contact and save.</p>
   <div class="stage"><div class="kapp" id="kapp">
   <nav class="knav" aria-label="Demo navigation"><div class="brand"><i></i>Keela</div>
     <span>Home</span><span class="on">Contacts</span><span>Fundraising</span><span>Impact areas</span><span>Campaigns</span><span>Forms</span><span>Communications</span><span>Automation</span><span>Pipelines</span><span>Memberships</span><span>Reports</span><span>Events</span></nav>
@@ -457,12 +537,12 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   </div>
   <div class="ktoast" id="ktoast" hidden></div>
 </div></div>
-  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>Global tabs on a personal page.</b> Contacts, Companies, Households and Segments, with "Interactions" selected while viewing Sarah.</td><td><b>Tabs that belong to the person.</b> Profile, interactions, to-dos, fundraising, memberships, volunteering and pipelines, all about Sarah.</td></tr><tr><td><span class="n">2</span></td><td><b>Lifetime totals with no time.</b> "$130,000 in donations," but no sign of whether she gave last week or five years ago.</td><td><b>What changed, and when.</b> "$2,420 this month, up 40%," with a 12-month trend that tells a fundraiser it is time to call.</td></tr><tr><td><span class="n">3</span></td><td><b>Placeholders and repeats.</b> Six Highlights rows read "Label / Placeholder," two panels carry the same paragraph, and the menu is labeled "Button."</td><td><b>Highlights a fundraiser uses, two clear actions.</b> Household, tags and assignee, plus "To-do" and "Send email."</td></tr></tbody></table>
+  <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>Global tabs on a personal page.</b> Contacts, Companies, Households and Segments, with "Interactions" selected while viewing Sarah.</td><td><b>Tabs that belong to the person.</b> Profile, interactions, to-dos, fundraising, memberships, volunteering and pipelines, all about Sarah.</td></tr><tr><td><span class="n">2</span></td><td><b>Lifetime totals with no time.</b> "$130,000 in donations," but no sign of whether she gave last week or five years ago.</td><td><b>What changed, and when.</b> "$2,420 this month, up 40%," with a 12-month trend that tells a fundraiser it is time to call.</td></tr><tr><td><span class="n">3</span></td><td><b>Placeholders and repeats.</b> Six Highlights rows read "Label / Placeholder," two panels carry the same paragraph, and the menu is labelled "Button."</td><td><b>Highlights a fundraiser uses, two clear actions.</b> Household, tags and assignee, plus "To-do" and "Send email."</td></tr></tbody></table>
 </section><section class="chapter" id="list" data-spy>
   <div class="chead"><h2>A list you can act on</h2></div>
   <p class="csum">Where fundraisers find who to contact next.</p>
   
-  <p class="try"><b>Try it</b>Filter by type or assignee, show only hard-bounced emails, or search. Hover "+2" to see hidden tags.</p>
+  <p class="try"><b>Try it</b>Filter by type, show only hard-bounced emails, or search. "+2" means two more tags; on a computer, hover it to see them.</p>
   <div class="stage"><div class="klist" id="list2"></div></div>
   <table class="changes"><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><span class="n">1</span></td><td><b>A count that disagrees with itself.</b> "129 Contacts" above pagination that reads "0 of 1."</td><td><b>A count that follows the filters.</b> The heading updates as you narrow the list.</td></tr><tr><td><span class="n">2</span></td><td><b>One click from deleting a tag.</b> Every row carries removable "Tag Name ×" chips.</td><td><b>Read-only tags with overflow.</b> One tag shown, the rest behind "+2." Editing lives on the record.</td></tr><tr><td><span class="n">3</span></td><td><b>Nothing to scan by.</b> No status, no filters, empty assignee avatars; every row looks the same.</td><td><b>Filters in plain words and a deliverability status.</b> "Hard bounced" warns you before you write the email.</td></tr></tbody></table>
 </section><section class="chapter" id="shipped" data-spy>
@@ -474,7 +554,7 @@ details.notes-draft summary{cursor:pointer;font-weight:600}
   <p class="csum">Owning the gaps in my own design is part of the work.</p>
   <table class="changes"><thead><tr><th></th><th>In my design</th><th>Next step</th></tr></thead><tbody>
     <tr><td><span class="n">1</span></td><td><b>Template copy and casing.</b> "Track, Manage And Forecast Your Customers And Orders" is e-commerce kit copy in Title Case, and emails were Title Cased too.</td><td><b>Write for fundraisers, and never restyle data.</b> Fixed in the demo.</td></tr>
-    <tr><td><span class="n">2</span></td><td><b>Red for a volunteering dip.</b> A 10% drop in hours shown in alarm red reads as failure.</td><td><b>Neutral color with seasonal context:</b> the same month last year.</td></tr>
+    <tr><td><span class="n">2</span></td><td><b>Red for a volunteering dip.</b> A 10% drop in hours shown in alarm red reads as failure.</td><td><b>Neutral colour with seasonal context:</b> the same month last year.</td></tr>
     <tr><td><span class="n">3</span></td><td><b>"Interactions" lists people.</b> The tab shows names, emails and phones.</td><td><b>A timeline of touches:</b> calls, emails, gifts and events.</td></tr>
     <tr><td><span class="n">4</span></td><td><b>A database ID in Highlights.</b> Noise for a fundraiser.</td><td><b>Move it to a Details drawer</b> for the admins who need it.</td></tr>
   </tbody></table>
@@ -536,7 +616,6 @@ function interactions(){const rows=PEOPLE.filter(p=>(f.type==="All"||p.type===f.
   const chip=(k,v,lab)=>`<button class="kchip" type="button" data-k="${k}" data-v="${v}" aria-pressed="${String(f[k]===v)}">${lab}</button>`;
   C.innerHTML=`<h4>${rows.length} ${rows.length===1?"interaction":"interactions"}</h4>
   <div class="kbar">${["All","Donor","Volunteer","Member"].map(v=>chip("type",v,v==="All"?"All types":v)).join("")}
-    <span style="width:8px"></span>${["All","Allen A.","Jamie L."].map(v=>chip("assignee",v,v==="All"?"Any assignee":v)).join("")}
     <button class="kchip" type="button" id="bchip" aria-pressed="${f.bounced}">Hard bounced only</button>
     <input class="ksearch" id="ksearch" type="search" placeholder="Search name, email, tag" value="${f.q}" aria-label="Search interactions"></div>
   <table class="kt"><thead><tr><th>Contact</th><th>Primary email</th><th>Phone</th><th>Email status</th><th>Tags</th><th>Assignee</th></tr></thead><tbody>
@@ -546,11 +625,11 @@ function interactions(){const rows=PEOPLE.filter(p=>(f.type==="All"||p.type===f.
   document.getElementById("bchip").addEventListener("click",()=>{f.bounced=!f.bounced; render();});
   const s=document.getElementById("ksearch"); s.addEventListener("input",()=>{f.q=s.value; const pos=s.selectionStart; render(); const n=document.getElementById("ksearch"); n.focus(); n.setSelectionRange(pos,pos);});}
 function todosTab(){C.innerHTML=`<h4>To-dos</h4><ul class="ktodo">${todos.map((t,i)=>`<li><input type="checkbox" id="td${i}"><label for="td${i}">${t}</label></li>`).join("")}</ul>`;}
-function fundraising(){const d=DON.map((v,i)=>({m:M[i],v,i}));
+function fundraising(){const narrow=matchMedia("(max-width:760px)").matches, d=DON.map((v,i)=>({m:M[i],v,i}));
   C.innerHTML=`<h4>Sarah gave $2,420 this month, 40% more than last month</h4><div class="ksubt">Donations by month, last 12 months</div><div id="fchart" style="margin-top:14px"></div>
-  <table class="kt"><thead><tr><th>Date</th><th>Amount</th><th>Campaign</th></tr></thead><tbody>${GIFTS.map(g=>`<tr><td>${g[0]}</td><td>${g[1]}</td><td>${g[2]}</td></tr>`).join("")}</tbody></table>`;
-  if(window.Plot) document.getElementById("fchart").replaceChildren(Plot.plot({width:540,height:200,marginLeft:48,style,
-    x:{domain:M,label:null,tickSize:0},y:{grid:true,label:null,tickFormat:v=>"$"+d3.format(",")(v)},
+  <table class="kt kgifts"><thead><tr><th>Date</th><th>Amount</th><th>Campaign</th></tr></thead><tbody>${GIFTS.map(g=>`<tr><td>${g[0]}</td><td>${g[1]}</td><td>${g[2]}</td></tr>`).join("")}</tbody></table>`;
+  if(window.Plot) document.getElementById("fchart").replaceChildren(Plot.plot({width:Math.min(540,C.clientWidth-(narrow?32:48)),height:200,marginLeft:48,style,
+    x:{domain:M,label:null,tickSize:0,tickFormat:m=>narrow?m[0]:m},y:{grid:true,label:null,tickFormat:v=>"$"+d3.format(",")(v)},
     marks:[Plot.barY(d,{x:"m",y:"v",fill:(x)=>x.i>=10?"#7f56d9":"#d6bbfb",insetLeft:4,insetRight:4,title:x=>x.m+": $"+x.v.toLocaleString(),tip:true}),
       Plot.text(d.slice(-1),{x:"m",y:"v",text:x=>"$"+x.v.toLocaleString(),dy:-8,fontWeight:700}),Plot.ruleY([0],{stroke:"#98a2b3"})]}));}
 function empty(t){C.innerHTML=`<h4>${t}</h4><div class="kempty">This tab isn't part of the demo. Profile, Interactions, To-dos and Fundraising are live.</div>`;}
@@ -567,7 +646,7 @@ const PEOPLE=[{"name": "Maya Chen", "email": "maya.chen@example.org", "phone": "
 function draw(focusSearch){const rows=PEOPLE.filter(p=>(f.type==="All"||p.type===f.type)&&(f.assignee==="All"||p.assignee===f.assignee)&&(!f.bounced||p.bounced)&&(!f.q||(p.name+" "+p.email+" "+p.tags.join(" ")).toLowerCase().includes(f.q.toLowerCase())));
   const chip=(k,v,lab)=>`<button class="kchip" type="button" data-k="${k}" data-v="${v}" aria-pressed="${String(f[k]===v)}">${lab}</button>`;
   el.innerHTML=`<h4>${rows.length} ${rows.length===1?"contact":"contacts"}</h4>
-  <div class="kbar">${["All","Donor","Volunteer","Member"].map(v=>chip("type",v,v==="All"?"All types":v)).join("")}<span style="width:8px"></span>${["All","Allen A.","Jamie L."].map(v=>chip("assignee",v,v==="All"?"Any assignee":v)).join("")}
+  <div class="kbar">${["All","Donor","Volunteer","Member"].map(v=>chip("type",v,v==="All"?"All types":v)).join("")}
   <button class="kchip" type="button" data-b="1" aria-pressed="${f.bounced}">Hard bounced only</button><input class="ksearch" type="search" placeholder="Search name, email, tag" value="${f.q}" aria-label="Search contacts"></div>
   <table class="kt"><thead><tr><th>Contact</th><th>Primary email</th><th>Phone</th><th>Email status</th><th>Tags</th><th>Assignee</th></tr></thead><tbody>
   ${rows.map(p=>`<tr><td><span class="kini">${p.name.split(" ").map(x=>x[0]).join("")}</span>${p.name}</td><td>${p.email}</td><td>${p.phone}</td><td>${p.bounced?'<span class="kbounce">Hard bounced</span>':""}</td><td>${p.tags.length?`<span class="ktag">${p.tags[0]}</span>${p.tags.length>1?`<span class="kplus" title="${p.tags.slice(1).join(", ")}">+${p.tags.length-1}</span>`:""}`:""}</td><td>${p.assignee}</td></tr>`).join("")||'<tr><td colspan="6" class="kempty">No contacts match these filters.</td></tr>'}</tbody></table>`;

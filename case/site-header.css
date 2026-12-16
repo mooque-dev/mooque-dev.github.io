@@ -1,0 +1,33 @@
+/* The site header for the two standalone case pages (Keela Contacts and Cancer
+   Care). Mirrors components/Header.tsx: change one, change the other. */
+.sitebar{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--paper) 90%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.sitebar .wrap{display:flex;align-items:center;gap:8px;height:64px}
+.sb-home{display:inline-flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:17px;line-height:1;letter-spacing:-.01em}
+.sb-home:hover{opacity:.7}
+.sb-home img{width:22px;height:22px;image-rendering:pixelated}
+.sitebar nav{display:flex;gap:4px;margin-right:8px}
+.sitebar nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:14px;color:var(--muted);text-decoration:none}
+.sitebar nav a:hover,.sitebar nav a[aria-current="page"]{color:var(--ink)}
+.sitebar nav a[aria-current="page"]::after{content:"";position:absolute;left:12px;right:12px;bottom:10px;height:1px;background:currentColor}
+.sb-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+.sb-btn:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.sb-btn svg{display:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+:root:not([data-theme="dark"]) .sb-moon,:root[data-theme="dark"] .sb-sun{display:block}
+.sb-menu{display:none;flex-direction:column;gap:6px;margin-left:4px;border-radius:8px}
+.sb-menu span{width:20px;height:1px;background:currentColor}
+.sitebar :is(a,button):focus-visible,.sb-sheet a:focus-visible{outline:2px solid var(--seal);outline-offset:2px;border-radius:6px}
+.sb-sheet{position:fixed;inset:0 0 0 auto;width:288px;height:100%;max-width:none;max-height:none;margin:0;padding:64px 8px 0;border:0;border-left:1px solid var(--border);background:var(--paper);color:var(--ink)}
+.sb-sheet::backdrop{background:rgba(0,0,0,.1);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.sb-sheet a{display:flex;align-items:center;min-height:52px;padding:0 8px;font-size:18px;line-height:24px;color:var(--muted);text-decoration:none}
+.sb-sheet a[aria-current="page"]{color:var(--ink);font-weight:500}
+@media(max-width:767px){.sitebar nav{display:none}.sb-menu{display:inline-flex}}
+
+/* The header stays put, so the chapter row sits under it and the "Try it" line
+   scrolls away with the page. */
+.topstack{display:contents}
+.topstack .cnav{position:sticky;top:64px;z-index:30}
+.chapter,#try{scroll-margin-top:128px}
+@media(min-width:1200px){
+.topstack .cnav{position:fixed;top:168px}
+.chapter,#try{scroll-margin-top:88px}
+}
